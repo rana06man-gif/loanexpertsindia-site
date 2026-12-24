@@ -1,0 +1,6 @@
+{
+  "name": "Loan Experts India",
+  "description": "Loan consultancy in Greater Noida helping individuals and businesses understand loan options and prepare documents. Not a bank or lender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
